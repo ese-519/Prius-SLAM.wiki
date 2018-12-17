@@ -3,8 +3,7 @@
 This project will be phase 1 of an effort of building an autonomous car. It is aimed at interfacing all sensors required to build and control an autonomous car. It focuses on using a monocular camera to simultaneously map and localize in its environment. This component was integrated with a small car to demonstrate the pure pursuit algorithm
 
 ##**Overall system architecture**
-
-![System Architecture](https://ibb.co/BGdZ6Pp)\
+![System Architecture](https://ibb.co/BGdZ6Pp)
 
 ## **Baseline Goals**
 **Baseline 1:** Running ORB SLAM using a monocular camera using Nvidia Jetson TX1 \

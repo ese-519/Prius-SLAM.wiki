@@ -302,11 +302,11 @@ This should generate a camera window which can generate bounding boxes around ob
 2. Import errors for pure_pursuit
 		Use the following command to import the required packages. Using **python2.7 -m pip** we make sure the packages do not install in the latest python installed but only go the desired python library.
 
-		``` python 
-		python2.7 -m pip install SomePackage # specifically Python 2.7
-		```
-		Where SomePackage is
-		* Recordclass
-		* Skimage
+     ``` python 
+     python2.7 -m pip install SomePackage # specifically Python 2.7
+     ```
+     Where SomePackage is
+     * Recordclass
+     * Skimage
 
 
